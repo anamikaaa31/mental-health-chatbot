@@ -1,0 +1,14 @@
+async function saveMessage(text, sender) {
+  const { error } = await supabase.from("chat_messages").insert([
+    {
+      user_id: userId,
+      chat_id: currentChatId,
+      message: text,
+      sender: sender,
+    },
+  ]);
+
+  if (error) {
+    console.error("Save message error:", error);
+  }
+}

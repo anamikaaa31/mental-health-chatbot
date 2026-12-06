@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COVE | Sign Up</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <header class="brand">
+        <div class="logo">🧠</div>
+        <h1>COVE</h1>
+        <p>A calm space to talk 💬</p>
+      </header>
+
+      <form id="signupForm" class="form">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" placeholder="Your full name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            placeholder="Example: priya#12@gmail.com"
+            autocomplete="email"
+            required
+          />
+          <small class="hint" id="emailHint"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="passwordRow">
+            <input
+              id="password"
+              type="password"
+              placeholder="Example: Pass@123"
+              minlength="6"
+              required
+            />
+            <button type="button" class="ghostBtn" id="togglePass">Show</button>
+          </div>
+          <small class="hint" id="passHint"></small>
+        </div>
+
+        <button class="btn primary" type="submit">Create account</button>
+        <p class="msg" id="msg"></p>
+
+        <p class="footer">
+          Already have an account?
+          <a class="link" href="login.html">Login</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="signup.js"></script>
+</body>
+</html>

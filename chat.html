@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COVE | Chat</title>
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="logoBox">
+          <div class="logo">🧠</div>
+          <div>
+            <h2>COVE</h2>
+            <p>Your calm AI companion</p>
+          </div>
+        </div>
+
+        <button class="newChatBtn" id="newChatBtn" type="button">+ New Chat</button>
+
+        <div class="history">
+          <h3>Recent Chats</h3>
+          <ul id="chatHistory"></ul>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <p class="userLabel">Logged in user</p>
+        <button class="logoutBtn" id="logoutBtn" type="button">Logout</button>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="mainContent">
+      <header class="chatHeader">
+        <div>
+          <h1>COVE Assistant</h1>
+          <p>Online • Safe space to talk 💬</p>
+        </div>
+      </header>
+
+      <!-- Top Options -->
+      <div class="top-options">
+        <button id="chatViewBtn" class="option-btn active" type="button">Chat</button>
+        <button id="moodTrackerBtn" class="option-btn" type="button">Mood Tracker</button>
+      </div>
+
+      <!-- Chat View -->
+      <div id="chatViewSection">
+        <section class="chatMessages" id="chatMessages"></section>
+
+        <form class="chatInputArea" id="chatForm">
+          <input
+            type="text"
+            id="chatInput"
+            placeholder="Share how you feel..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="sendBtn">Send</button>
+        </form>
+      </div>
+
+      <!-- Mood Tracker View -->
+      <div id="moodTrackerSection" style="display: none;">
+        <div class="mood-dashboard">
+          <h3>Mood Tracker Dashboard</h3>
+
+          <div id="dailyMoodCard" class="mood-card">
+            Today's Mood: Loading...
+          </div>
+
+          <div class="chart-container">
+            <canvas id="weeklyMoodChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COVE | Login</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <header class="brand">
+        <div class="logo">🧠</div>
+        <h1>COVE</h1>
+        <p>A calm space to talk 💬</p>
+      </header>
+
+      <form id="loginForm" class="form">
+        <div class="field">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            type="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+          <small class="hint" id="emailHint"></small>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <div class="passwordRow">
+            <input
+              id="password"
+              type="password"
+              placeholder="parry#123"
+              autocomplete="current-password"
+              required
+            />
+            <button type="button" class="ghostBtn" id="togglePass">Show</button>
+          </div>
+          <small class="hint" id="passHint"></small>
+        </div>
+
+        <div class="row">
+          <label class="check">
+            <input type="checkbox" id="rememberMe" />
+            Remember me
+          </label>
+          <a class="link" href="#" id="forgotLink">Forgot password?</a>
+        </div>
+
+        <button class="btn primary" type="submit">Login</button>
+
+        <p class="msg" id="msg"></p>
+
+        <p class="footer">
+          New here? <a class="link" href="signup.html">Create account</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Forgot Password Modal -->
+  <div id="forgotModal" class="modal hidden">
+    <div class="modal-content">
+      <button type="button" class="close-btn" id="closeModal">&times;</button>
+      <h2>Reset Password</h2>
+      <p class="modal-text">Enter your email to receive a password reset link.</p>
+
+      <div class="field">
+        <input
+          type="email"
+          id="resetEmail"
+          class="modal-input"
+          placeholder="Enter your email"
+          autocomplete="email"
+        />
+      </div>
+
+      <button type="button" id="sendResetBtn" class="btn primary modal-btn">
+        Send Reset Link
+      </button>
+
+      <p id="resetMessage" class="reset-message"></p>
+    </div>
+  </div>
+
+  <script type="module" src="login.js"></script>
+</body>
+</html>
